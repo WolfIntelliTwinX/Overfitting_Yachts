@@ -1,0 +1,9 @@
+numpy
+matplotlib
+pillow
+nbformat
+nbclient
+ipykernel
+pytest
+scikit-learn
+pandas
